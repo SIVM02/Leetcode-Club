@@ -38,7 +38,7 @@ Constraints:
  *
  * INSIGHTS GAIN FROM THIS QUESTION: ( ANY NOTES, IDEAS, NEW TRICKS / THIS WILL HELP IN QUICK REVISION )
          1. Base cases are necessary to stop recursion.
- *    - If n <= 1, return n.
+ *           - If n <= 1, return n.
  *
  * 2. Recursive relationship:
  *    - F(n) depends on F(n-1) and F(n-2).
