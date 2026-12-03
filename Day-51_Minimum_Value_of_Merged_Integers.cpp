@@ -83,7 +83,6 @@ n is even
  * __________________________________________________
  *
  */
-
 class Solution {
 public:
     int minMergedInteger(vector<int>& nums) {
