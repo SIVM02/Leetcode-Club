@@ -83,8 +83,7 @@ Explanation O
  *      - Integer division in C++ automatically gives the required quotient.
  *      - Time Complexity: O(n)
  *      - Space Complexity: O(n) for the result vector.
- *                 ____________________________
- *
+ *                 ___________________________
  */
 
 #include <bits/stdc++.h>
