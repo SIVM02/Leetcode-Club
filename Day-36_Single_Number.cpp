@@ -23,7 +23,6 @@ Constraints:
 1 <= nums.length <= 3 * 104
 -3 * 104 <= nums[i] <= 3 * 104
 Each element in the array appears twice except for one element which appears only once.
-
  * __________________________________________________
  * Write statement notes here
  *        --> Sorting places duplicate elements next to each other.
@@ -38,7 +37,6 @@ Each element in the array appears twice except for one element which appears onl
  * __________________________________________________
  *
  */
-
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
